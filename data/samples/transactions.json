@@ -1,0 +1,1942 @@
+[
+  {
+    "transaction_number": "TXN20250717001",
+    "transaction_date": "2025-07-17T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Card",
+    "subtotal": 117992.0,
+    "tax_rate": 18.0,
+    "tax_amount": 21238.559999999998,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 139230.56,
+    "amount_paid": 139234.84739944382,
+    "change_amount": 66.9435683033953,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Adidas T-Shirt",
+        "quantity": 3,
+        "unit_price": 1999.0,
+        "total_price": 5997.0
+      },
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 1,
+        "unit_price": 89999.0,
+        "total_price": 89999.0
+      },
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 2,
+        "unit_price": 2999.0,
+        "total_price": 5998.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 2,
+        "unit_price": 7999.0,
+        "total_price": 15998.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250728002",
+    "transaction_date": "2025-07-28T15:03:32.777755",
+    "customer_name": "Mike Johnson",
+    "payment_method": "Cash",
+    "subtotal": 187997.0,
+    "tax_rate": 18.0,
+    "tax_amount": 33839.46,
+    "discount_rate": 5,
+    "discount_amount": 11091.823,
+    "total_amount": 210744.637,
+    "amount_paid": 210819.43785085148,
+    "change_amount": 90.2470225302095,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 2,
+        "unit_price": 89999.0,
+        "total_price": 179998.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 1,
+        "unit_price": 7999.0,
+        "total_price": 7999.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250719003",
+    "transaction_date": "2025-07-19T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Digital Wallet",
+    "subtotal": 520478.0,
+    "tax_rate": 18.0,
+    "tax_amount": 93686.04,
+    "discount_rate": 5,
+    "discount_amount": 30708.202000000005,
+    "total_amount": 583455.838,
+    "amount_paid": 583494.4973031391,
+    "change_amount": 68.72606875689235,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 2,
+        "unit_price": 40.0,
+        "total_price": 80.0
+      },
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 2,
+        "unit_price": 125000.0,
+        "total_price": 250000.0
+      },
+      {
+        "product_name": "The Alchemist",
+        "quantity": 2,
+        "unit_price": 299.0,
+        "total_price": 598.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 2,
+        "unit_price": 134900.0,
+        "total_price": 269800.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250710004",
+    "transaction_date": "2025-07-10T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Digital Wallet",
+    "subtotal": 37075.0,
+    "tax_rate": 18.0,
+    "tax_amount": 6673.5,
+    "discount_rate": 20,
+    "discount_amount": 8749.7,
+    "total_amount": 34998.8,
+    "amount_paid": 35093.07678792309,
+    "change_amount": 92.53652022474125,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 2,
+        "unit_price": 40.0,
+        "total_price": 80.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 1,
+        "unit_price": 1999.0,
+        "total_price": 1999.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 1,
+        "unit_price": 7999.0,
+        "total_price": 7999.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 3,
+        "unit_price": 8999.0,
+        "total_price": 26997.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250717005",
+    "transaction_date": "2025-07-17T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Digital Wallet",
+    "subtotal": 133760.0,
+    "tax_rate": 18.0,
+    "tax_amount": 24076.8,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 157836.8,
+    "amount_paid": 157910.35712688143,
+    "change_amount": 58.96017027617199,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "unit_price": 29990.0,
+        "total_price": 89970.0
+      },
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 3,
+        "unit_price": 599.0,
+        "total_price": 1797.0
+      },
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 3,
+        "unit_price": 4999.0,
+        "total_price": 14997.0
+      },
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 1,
+        "unit_price": 2999.0,
+        "total_price": 2999.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 3,
+        "unit_price": 7999.0,
+        "total_price": 23997.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250714006",
+    "transaction_date": "2025-07-14T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Digital Wallet",
+    "subtotal": 417697.0,
+    "tax_rate": 18.0,
+    "tax_amount": 75185.45999999999,
+    "discount_rate": 15,
+    "discount_amount": 73932.36899999999,
+    "total_amount": 418950.09099999996,
+    "amount_paid": 418994.4210651703,
+    "change_amount": 17.910576814843807,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 2,
+        "unit_price": 4999.0,
+        "total_price": 9998.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 3,
+        "unit_price": 134900.0,
+        "total_price": 404700.0
+      },
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 1,
+        "unit_price": 2999.0,
+        "total_price": 2999.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250714007",
+    "transaction_date": "2025-07-14T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Card",
+    "subtotal": 213774.0,
+    "tax_rate": 18.0,
+    "tax_amount": 38479.32,
+    "discount_rate": 10,
+    "discount_amount": 25225.332000000002,
+    "total_amount": 227027.988,
+    "amount_paid": 227111.47692902703,
+    "change_amount": 2.2116959767299704,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "The Alchemist",
+        "quantity": 3,
+        "unit_price": 299.0,
+        "total_price": 897.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 2,
+        "unit_price": 29990.0,
+        "total_price": 59980.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 1,
+        "unit_price": 134900.0,
+        "total_price": 134900.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 1,
+        "unit_price": 7999.0,
+        "total_price": 7999.0
+      },
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 2,
+        "unit_price": 4999.0,
+        "total_price": 9998.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250712008",
+    "transaction_date": "2025-07-12T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Digital Wallet",
+    "subtotal": 561833.0,
+    "tax_rate": 18.0,
+    "tax_amount": 101129.94,
+    "discount_rate": 20,
+    "discount_amount": 132592.588,
+    "total_amount": 530370.352,
+    "amount_paid": 530397.1355232974,
+    "change_amount": 78.01329643942881,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 2,
+        "unit_price": 134900.0,
+        "total_price": 269800.0
+      },
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 3,
+        "unit_price": 89999.0,
+        "total_price": 269997.0
+      },
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 1,
+        "unit_price": 40.0,
+        "total_price": 40.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 2,
+        "unit_price": 8999.0,
+        "total_price": 17998.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 2,
+        "unit_price": 1999.0,
+        "total_price": 3998.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250802009",
+    "transaction_date": "2025-08-02T15:03:32.777755",
+    "customer_name": "Mike Johnson",
+    "payment_method": "Cash",
+    "subtotal": 131027.0,
+    "tax_rate": 18.0,
+    "tax_amount": 23584.86,
+    "discount_rate": 10,
+    "discount_amount": 15461.186,
+    "total_amount": 139150.674,
+    "amount_paid": 139238.49647374352,
+    "change_amount": 8.126215025811689,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 3,
+        "unit_price": 10.0,
+        "total_price": 30.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 3,
+        "unit_price": 1999.0,
+        "total_price": 5997.0
+      },
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 1,
+        "unit_price": 125000.0,
+        "total_price": 125000.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250725010",
+    "transaction_date": "2025-07-25T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Cash",
+    "subtotal": 27995.0,
+    "tax_rate": 18.0,
+    "tax_amount": 5039.099999999999,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 33034.1,
+    "amount_paid": 33105.091096480544,
+    "change_amount": 77.31422595401818,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 3,
+        "unit_price": 7999.0,
+        "total_price": 23997.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 2,
+        "unit_price": 1999.0,
+        "total_price": 3998.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250719011",
+    "transaction_date": "2025-07-19T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Card",
+    "subtotal": 148994.0,
+    "tax_rate": 18.0,
+    "tax_amount": 26818.92,
+    "discount_rate": 20,
+    "discount_amount": 35162.583999999995,
+    "total_amount": 140650.33599999998,
+    "amount_paid": 140696.9069079681,
+    "change_amount": 62.621002091735136,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 2,
+        "unit_price": 12995.0,
+        "total_price": 25990.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "unit_price": 29990.0,
+        "total_price": 89970.0
+      },
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 3,
+        "unit_price": 2999.0,
+        "total_price": 8997.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 2,
+        "unit_price": 20.0,
+        "total_price": 40.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 3,
+        "unit_price": 7999.0,
+        "total_price": 23997.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250725012",
+    "transaction_date": "2025-07-25T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Card",
+    "subtotal": 291395.0,
+    "tax_rate": 18.0,
+    "tax_amount": 52451.1,
+    "discount_rate": 15,
+    "discount_amount": 51576.91499999999,
+    "total_amount": 292269.185,
+    "amount_paid": 292348.27263597964,
+    "change_amount": 32.010545650613494,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "The Alchemist",
+        "quantity": 2,
+        "unit_price": 299.0,
+        "total_price": 598.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 2,
+        "unit_price": 134900.0,
+        "total_price": 269800.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 2,
+        "unit_price": 7999.0,
+        "total_price": 15998.0
+      },
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 1,
+        "unit_price": 4999.0,
+        "total_price": 4999.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250718013",
+    "transaction_date": "2025-07-18T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Cash",
+    "subtotal": 347272.0,
+    "tax_rate": 18.0,
+    "tax_amount": 62508.96,
+    "discount_rate": 15,
+    "discount_amount": 61467.144,
+    "total_amount": 348313.816,
+    "amount_paid": 348372.69040794036,
+    "change_amount": 18.73211695847567,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 3,
+        "unit_price": 89999.0,
+        "total_price": 269997.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 2,
+        "unit_price": 29990.0,
+        "total_price": 59980.0
+      },
+      {
+        "product_name": "The Alchemist",
+        "quantity": 1,
+        "unit_price": 299.0,
+        "total_price": 299.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 1,
+        "unit_price": 7999.0,
+        "total_price": 7999.0
+      },
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 3,
+        "unit_price": 2999.0,
+        "total_price": 8997.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250728014",
+    "transaction_date": "2025-07-28T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Cash",
+    "subtotal": 275872.0,
+    "tax_rate": 18.0,
+    "tax_amount": 49656.96,
+    "discount_rate": 5,
+    "discount_amount": 16276.448000000002,
+    "total_amount": 309252.51200000005,
+    "amount_paid": 309286.0020974868,
+    "change_amount": 25.481835967395455,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 3,
+        "unit_price": 89999.0,
+        "total_price": 269997.0
+      },
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 2,
+        "unit_price": 10.0,
+        "total_price": 20.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 2,
+        "unit_price": 1999.0,
+        "total_price": 3998.0
+      },
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 3,
+        "unit_price": 599.0,
+        "total_price": 1797.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 3,
+        "unit_price": 20.0,
+        "total_price": 60.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250722015",
+    "transaction_date": "2025-07-22T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Card",
+    "subtotal": 133011.0,
+    "tax_rate": 18.0,
+    "tax_amount": 23941.98,
+    "discount_rate": 15,
+    "discount_amount": 23542.947,
+    "total_amount": 133410.033,
+    "amount_paid": 133507.6942900658,
+    "change_amount": 20.76525882660644,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 3,
+        "unit_price": 7999.0,
+        "total_price": 23997.0
+      },
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 2,
+        "unit_price": 10.0,
+        "total_price": 20.0
+      },
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 3,
+        "unit_price": 2999.0,
+        "total_price": 8997.0
+      },
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 2,
+        "unit_price": 4999.0,
+        "total_price": 9998.0
+      },
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 1,
+        "unit_price": 89999.0,
+        "total_price": 89999.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250801016",
+    "transaction_date": "2025-08-01T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Card",
+    "subtotal": 377079.0,
+    "tax_rate": 18.0,
+    "tax_amount": 67874.22,
+    "discount_rate": 20,
+    "discount_amount": 88990.644,
+    "total_amount": 355962.576,
+    "amount_paid": 356062.00199457735,
+    "change_amount": 36.2144422835554,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Football Size 5",
+        "quantity": 1,
+        "unit_price": 1999.0,
+        "total_price": 1999.0
+      },
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 2,
+        "unit_price": 40.0,
+        "total_price": 80.0
+      },
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 3,
+        "unit_price": 125000.0,
+        "total_price": 375000.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250805017",
+    "transaction_date": "2025-08-05T15:03:32.777755",
+    "customer_name": "John Doe",
+    "payment_method": "Cash",
+    "subtotal": 89970.0,
+    "tax_rate": 18.0,
+    "tax_amount": 16194.599999999999,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 106164.6,
+    "amount_paid": 106207.01446612315,
+    "change_amount": 86.56939126056386,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "unit_price": 29990.0,
+        "total_price": 89970.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250804018",
+    "transaction_date": "2025-08-04T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Digital Wallet",
+    "subtotal": 1999.0,
+    "tax_rate": 18.0,
+    "tax_amount": 359.82,
+    "discount_rate": 20,
+    "discount_amount": 471.76400000000007,
+    "total_amount": 1887.056,
+    "amount_paid": 1914.6940659448846,
+    "change_amount": 84.89074870790182,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Adidas T-Shirt",
+        "quantity": 1,
+        "unit_price": 1999.0,
+        "total_price": 1999.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250715019",
+    "transaction_date": "2025-07-15T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Cash",
+    "subtotal": 3998.0,
+    "tax_rate": 18.0,
+    "tax_amount": 719.64,
+    "discount_rate": 20,
+    "discount_amount": 943.5280000000001,
+    "total_amount": 3774.112,
+    "amount_paid": 3785.3588624080594,
+    "change_amount": 97.25272826614173,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Football Size 5",
+        "quantity": 2,
+        "unit_price": 1999.0,
+        "total_price": 3998.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250724020",
+    "transaction_date": "2025-07-24T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Digital Wallet",
+    "subtotal": 31033.0,
+    "tax_rate": 18.0,
+    "tax_amount": 5585.94,
+    "discount_rate": 20,
+    "discount_amount": 7323.7880000000005,
+    "total_amount": 29295.152000000002,
+    "amount_paid": 29303.680135371786,
+    "change_amount": 39.03431465036556,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 1,
+        "unit_price": 40.0,
+        "total_price": 40.0
+      },
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 1,
+        "unit_price": 12995.0,
+        "total_price": 12995.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 2,
+        "unit_price": 8999.0,
+        "total_price": 17998.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250707021",
+    "transaction_date": "2025-07-07T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Digital Wallet",
+    "subtotal": 45587.0,
+    "tax_rate": 18.0,
+    "tax_amount": 8205.66,
+    "discount_rate": 15,
+    "discount_amount": 8068.899,
+    "total_amount": 45723.761000000006,
+    "amount_paid": 45763.54550322916,
+    "change_amount": 78.75093013337028,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 1,
+        "unit_price": 599.0,
+        "total_price": 599.0
+      },
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 2,
+        "unit_price": 4999.0,
+        "total_price": 9998.0
+      },
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 1,
+        "unit_price": 12995.0,
+        "total_price": 12995.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 2,
+        "unit_price": 7999.0,
+        "total_price": 15998.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 3,
+        "unit_price": 1999.0,
+        "total_price": 5997.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250718022",
+    "transaction_date": "2025-07-18T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Cash",
+    "subtotal": 639.0,
+    "tax_rate": 18.0,
+    "tax_amount": 115.02,
+    "discount_rate": 15,
+    "discount_amount": 113.103,
+    "total_amount": 640.917,
+    "amount_paid": 674.3803141938411,
+    "change_amount": 88.38803994025545,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 1,
+        "unit_price": 40.0,
+        "total_price": 40.0
+      },
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 1,
+        "unit_price": 599.0,
+        "total_price": 599.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250716023",
+    "transaction_date": "2025-07-16T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Cash",
+    "subtotal": 30993.0,
+    "tax_rate": 18.0,
+    "tax_amount": 5578.74,
+    "discount_rate": 15,
+    "discount_amount": 5485.7609999999995,
+    "total_amount": 31085.979,
+    "amount_paid": 31179.053802934508,
+    "change_amount": 85.07967534899217,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 1,
+        "unit_price": 12995.0,
+        "total_price": 12995.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 2,
+        "unit_price": 8999.0,
+        "total_price": 17998.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250713024",
+    "transaction_date": "2025-07-13T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Card",
+    "subtotal": 473027.0,
+    "tax_rate": 18.0,
+    "tax_amount": 85144.86,
+    "discount_rate": 15,
+    "discount_amount": 83725.779,
+    "total_amount": 474446.081,
+    "amount_paid": 474494.6661619796,
+    "change_amount": 18.60828760144068,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 2,
+        "unit_price": 2999.0,
+        "total_price": 5998.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "unit_price": 29990.0,
+        "total_price": 89970.0
+      },
+      {
+        "product_name": "Adidas T-Shirt",
+        "quantity": 1,
+        "unit_price": 1999.0,
+        "total_price": 1999.0
+      },
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 3,
+        "unit_price": 125000.0,
+        "total_price": 375000.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 3,
+        "unit_price": 20.0,
+        "total_price": 60.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250803025",
+    "transaction_date": "2025-08-03T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Card",
+    "subtotal": 185917.0,
+    "tax_rate": 18.0,
+    "tax_amount": 33465.06,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 219382.06,
+    "amount_paid": 219450.86215161896,
+    "change_amount": 95.8730564933212,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 1,
+        "unit_price": 125000.0,
+        "total_price": 125000.0
+      },
+      {
+        "product_name": "The Alchemist",
+        "quantity": 3,
+        "unit_price": 299.0,
+        "total_price": 897.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 2,
+        "unit_price": 29990.0,
+        "total_price": 59980.0
+      },
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 1,
+        "unit_price": 40.0,
+        "total_price": 40.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250729026",
+    "transaction_date": "2025-07-29T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Card",
+    "subtotal": 37055.0,
+    "tax_rate": 18.0,
+    "tax_amount": 6669.9,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 43724.9,
+    "amount_paid": 43748.501128243595,
+    "change_amount": 19.272451581309724,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 2,
+        "unit_price": 7999.0,
+        "total_price": 15998.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 3,
+        "unit_price": 20.0,
+        "total_price": 60.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 2,
+        "unit_price": 8999.0,
+        "total_price": 17998.0
+      },
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 1,
+        "unit_price": 2999.0,
+        "total_price": 2999.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250722027",
+    "transaction_date": "2025-07-22T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Digital Wallet",
+    "subtotal": 471280.0,
+    "tax_rate": 18.0,
+    "tax_amount": 84830.4,
+    "discount_rate": 5,
+    "discount_amount": 27805.520000000004,
+    "total_amount": 528304.88,
+    "amount_paid": 528305.0474646679,
+    "change_amount": 63.769369788700715,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "The Alchemist",
+        "quantity": 2,
+        "unit_price": 299.0,
+        "total_price": 598.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 3,
+        "unit_price": 134900.0,
+        "total_price": 404700.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 3,
+        "unit_price": 8999.0,
+        "total_price": 26997.0
+      },
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 3,
+        "unit_price": 12995.0,
+        "total_price": 38985.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250711028",
+    "transaction_date": "2025-07-11T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Digital Wallet",
+    "subtotal": 49987.0,
+    "tax_rate": 18.0,
+    "tax_amount": 8997.66,
+    "discount_rate": 20,
+    "discount_amount": 11796.932,
+    "total_amount": 47187.728,
+    "amount_paid": 47228.73872426316,
+    "change_amount": 36.247871431514795,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 1,
+        "unit_price": 29990.0,
+        "total_price": 29990.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 1,
+        "unit_price": 1999.0,
+        "total_price": 1999.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 2,
+        "unit_price": 8999.0,
+        "total_price": 17998.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250720029",
+    "transaction_date": "2025-07-20T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Digital Wallet",
+    "subtotal": 74992.0,
+    "tax_rate": 18.0,
+    "tax_amount": 13498.56,
+    "discount_rate": 20,
+    "discount_amount": 17698.112,
+    "total_amount": 70792.448,
+    "amount_paid": 70851.01552322807,
+    "change_amount": 67.50597548345104,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 3,
+        "unit_price": 12995.0,
+        "total_price": 38985.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 3,
+        "unit_price": 1999.0,
+        "total_price": 5997.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 1,
+        "unit_price": 29990.0,
+        "total_price": 29990.0
+      },
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 2,
+        "unit_price": 10.0,
+        "total_price": 20.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250720030",
+    "transaction_date": "2025-07-20T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Card",
+    "subtotal": 619.0,
+    "tax_rate": 18.0,
+    "tax_amount": 111.42,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 730.42,
+    "amount_paid": 810.9857910597256,
+    "change_amount": 0.10800066170452283,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 1,
+        "unit_price": 599.0,
+        "total_price": 599.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 1,
+        "unit_price": 20.0,
+        "total_price": 20.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250707031",
+    "transaction_date": "2025-07-07T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Cash",
+    "subtotal": 180078.0,
+    "tax_rate": 18.0,
+    "tax_amount": 32414.039999999997,
+    "discount_rate": 20,
+    "discount_amount": 42498.408,
+    "total_amount": 169993.632,
+    "amount_paid": 170022.12981096908,
+    "change_amount": 44.9889867680904,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 3,
+        "unit_price": 20.0,
+        "total_price": 60.0
+      },
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 2,
+        "unit_price": 10.0,
+        "total_price": 20.0
+      },
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 2,
+        "unit_price": 89999.0,
+        "total_price": 179998.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250717032",
+    "transaction_date": "2025-07-17T15:03:32.777755",
+    "customer_name": "John Doe",
+    "payment_method": "Card",
+    "subtotal": 42015.0,
+    "tax_rate": 18.0,
+    "tax_amount": 7562.7,
+    "discount_rate": 10,
+    "discount_amount": 4957.77,
+    "total_amount": 44619.92999999999,
+    "amount_paid": 44681.550775351665,
+    "change_amount": 10.651012768750661,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 2,
+        "unit_price": 10.0,
+        "total_price": 20.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 3,
+        "unit_price": 7999.0,
+        "total_price": 23997.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 2,
+        "unit_price": 8999.0,
+        "total_price": 17998.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250716033",
+    "transaction_date": "2025-07-16T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Digital Wallet",
+    "subtotal": 977.0,
+    "tax_rate": 18.0,
+    "tax_amount": 175.85999999999999,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 1152.86,
+    "amount_paid": 1246.234953796003,
+    "change_amount": 59.41795023841428,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 2,
+        "unit_price": 40.0,
+        "total_price": 80.0
+      },
+      {
+        "product_name": "The Alchemist",
+        "quantity": 3,
+        "unit_price": 299.0,
+        "total_price": 897.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250716034",
+    "transaction_date": "2025-07-16T15:03:32.777755",
+    "customer_name": "Mike Johnson",
+    "payment_method": "Cash",
+    "subtotal": 283683.0,
+    "tax_rate": 18.0,
+    "tax_amount": 51062.939999999995,
+    "discount_rate": 15,
+    "discount_amount": 50211.890999999996,
+    "total_amount": 284534.049,
+    "amount_paid": 284589.4228621101,
+    "change_amount": 13.635996193101164,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 3,
+        "unit_price": 8999.0,
+        "total_price": 26997.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 1,
+        "unit_price": 134900.0,
+        "total_price": 134900.0
+      },
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 3,
+        "unit_price": 599.0,
+        "total_price": 1797.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 1,
+        "unit_price": 29990.0,
+        "total_price": 29990.0
+      },
+      {
+        "product_name": "Samsung Galaxy S23",
+        "quantity": 1,
+        "unit_price": 89999.0,
+        "total_price": 89999.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250802035",
+    "transaction_date": "2025-08-02T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Cash",
+    "subtotal": 647398.0,
+    "tax_rate": 18.0,
+    "tax_amount": 116531.64,
+    "discount_rate": 10,
+    "discount_amount": 76392.964,
+    "total_amount": 687536.676,
+    "amount_paid": 687610.5284309911,
+    "change_amount": 22.353077117353678,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 2,
+        "unit_price": 134900.0,
+        "total_price": 269800.0
+      },
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 1,
+        "unit_price": 599.0,
+        "total_price": 599.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 1,
+        "unit_price": 1999.0,
+        "total_price": 1999.0
+      },
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 3,
+        "unit_price": 125000.0,
+        "total_price": 375000.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250710036",
+    "transaction_date": "2025-07-10T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Cash",
+    "subtotal": 280796.0,
+    "tax_rate": 18.0,
+    "tax_amount": 50543.28,
+    "discount_rate": 5,
+    "discount_amount": 16566.964000000004,
+    "total_amount": 314772.31600000005,
+    "amount_paid": 314825.6960631728,
+    "change_amount": 72.47280482208589,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Adidas T-Shirt",
+        "quantity": 3,
+        "unit_price": 1999.0,
+        "total_price": 5997.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 2,
+        "unit_price": 134900.0,
+        "total_price": 269800.0
+      },
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 1,
+        "unit_price": 4999.0,
+        "total_price": 4999.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250727037",
+    "transaction_date": "2025-07-27T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Card",
+    "subtotal": 15084.0,
+    "tax_rate": 18.0,
+    "tax_amount": 2715.12,
+    "discount_rate": 15,
+    "discount_amount": 2669.868,
+    "total_amount": 15129.251999999999,
+    "amount_paid": 15132.871433765044,
+    "change_amount": 13.808279037599277,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Adidas T-Shirt",
+        "quantity": 1,
+        "unit_price": 1999.0,
+        "total_price": 1999.0
+      },
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 1,
+        "unit_price": 10.0,
+        "total_price": 10.0
+      },
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 2,
+        "unit_price": 40.0,
+        "total_price": 80.0
+      },
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 1,
+        "unit_price": 12995.0,
+        "total_price": 12995.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250805038",
+    "transaction_date": "2025-08-05T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Digital Wallet",
+    "subtotal": 5998.0,
+    "tax_rate": 18.0,
+    "tax_amount": 1079.6399999999999,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 7077.639999999999,
+    "amount_paid": 7142.447047714031,
+    "change_amount": 63.22074046184116,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 2,
+        "unit_price": 2999.0,
+        "total_price": 5998.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250714039",
+    "transaction_date": "2025-07-14T15:03:32.777755",
+    "customer_name": "John Doe",
+    "payment_method": "Cash",
+    "subtotal": 957.0,
+    "tax_rate": 18.0,
+    "tax_amount": 172.26,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 1129.26,
+    "amount_paid": 1181.18566755226,
+    "change_amount": 46.16951056115818,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "The Alchemist",
+        "quantity": 3,
+        "unit_price": 299.0,
+        "total_price": 897.0
+      },
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 2,
+        "unit_price": 10.0,
+        "total_price": 20.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 2,
+        "unit_price": 20.0,
+        "total_price": 40.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250706040",
+    "transaction_date": "2025-07-06T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Digital Wallet",
+    "subtotal": 60.0,
+    "tax_rate": 18.0,
+    "tax_amount": 10.799999999999999,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 70.8,
+    "amount_paid": 112.70115060000563,
+    "change_amount": 83.74134209786298,
+    "status": "refunded",
+    "items": [
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 3,
+        "unit_price": 20.0,
+        "total_price": 60.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250717041",
+    "transaction_date": "2025-07-17T15:03:32.777755",
+    "customer_name": "Mike Johnson",
+    "payment_method": "Card",
+    "subtotal": 375030.0,
+    "tax_rate": 18.0,
+    "tax_amount": 67505.4,
+    "discount_rate": 15,
+    "discount_amount": 66380.31,
+    "total_amount": 376155.09,
+    "amount_paid": 376243.1555969989,
+    "change_amount": 25.697178871021606,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 3,
+        "unit_price": 125000.0,
+        "total_price": 375000.0
+      },
+      {
+        "product_name": "Nestle KitKat",
+        "quantity": 3,
+        "unit_price": 10.0,
+        "total_price": 30.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250726042",
+    "transaction_date": "2025-07-26T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Card",
+    "subtotal": 225187.0,
+    "tax_rate": 18.0,
+    "tax_amount": 40533.659999999996,
+    "discount_rate": 20,
+    "discount_amount": 53144.132,
+    "total_amount": 212576.528,
+    "amount_paid": 212651.4766210572,
+    "change_amount": 89.22209193979506,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 1,
+        "unit_price": 125000.0,
+        "total_price": 125000.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 1,
+        "unit_price": 20.0,
+        "total_price": 20.0
+      },
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 2,
+        "unit_price": 599.0,
+        "total_price": 1198.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 1,
+        "unit_price": 8999.0,
+        "total_price": 8999.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 3,
+        "unit_price": 29990.0,
+        "total_price": 89970.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250801043",
+    "transaction_date": "2025-08-01T15:03:32.777755",
+    "customer_name": "Mike Johnson",
+    "payment_method": "Cash",
+    "subtotal": 15998.0,
+    "tax_rate": 18.0,
+    "tax_amount": 2879.64,
+    "discount_rate": 10,
+    "discount_amount": 1887.7640000000001,
+    "total_amount": 16989.876,
+    "amount_paid": 17088.055052088013,
+    "change_amount": 99.69588789416957,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 2,
+        "unit_price": 7999.0,
+        "total_price": 15998.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250718044",
+    "transaction_date": "2025-07-18T15:03:32.777755",
+    "customer_name": "Jane Smith",
+    "payment_method": "Card",
+    "subtotal": 250599.0,
+    "tax_rate": 18.0,
+    "tax_amount": 45107.82,
+    "discount_rate": 10,
+    "discount_amount": 29570.682,
+    "total_amount": 266136.13800000004,
+    "amount_paid": 266197.580052822,
+    "change_amount": 11.572715087269899,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 2,
+        "unit_price": 125000.0,
+        "total_price": 250000.0
+      },
+      {
+        "product_name": "Indoor Plant Pot",
+        "quantity": 1,
+        "unit_price": 599.0,
+        "total_price": 599.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": ""
+  },
+  {
+    "transaction_number": "TXN20250707045",
+    "transaction_date": "2025-07-07T15:03:32.777755",
+    "customer_name": "Walk-in Customer",
+    "payment_method": "Digital Wallet",
+    "subtotal": 454976.0,
+    "tax_rate": 18.0,
+    "tax_amount": 81895.68,
+    "discount_rate": 10,
+    "discount_amount": 53687.168,
+    "total_amount": 483184.51199999993,
+    "amount_paid": 483283.7830133161,
+    "change_amount": 72.1337100098026,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 2,
+        "unit_price": 2999.0,
+        "total_price": 5998.0
+      },
+      {
+        "product_name": "Sony WH-1000XM5",
+        "quantity": 1,
+        "unit_price": 29990.0,
+        "total_price": 29990.0
+      },
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 2,
+        "unit_price": 12995.0,
+        "total_price": 25990.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 2,
+        "unit_price": 8999.0,
+        "total_price": 17998.0
+      },
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 3,
+        "unit_price": 125000.0,
+        "total_price": 375000.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250722046",
+    "transaction_date": "2025-07-22T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Digital Wallet",
+    "subtotal": 157234.0,
+    "tax_rate": 18.0,
+    "tax_amount": 28302.12,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 185536.12,
+    "amount_paid": 185569.3511925325,
+    "change_amount": 48.921855801396305,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 2,
+        "unit_price": 7999.0,
+        "total_price": 15998.0
+      },
+      {
+        "product_name": "Adidas T-Shirt",
+        "quantity": 3,
+        "unit_price": 1999.0,
+        "total_price": 5997.0
+      },
+      {
+        "product_name": "iPhone 15 Pro",
+        "quantity": 1,
+        "unit_price": 134900.0,
+        "total_price": 134900.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 2,
+        "unit_price": 20.0,
+        "total_price": 40.0
+      },
+      {
+        "product_name": "The Alchemist",
+        "quantity": 1,
+        "unit_price": 299.0,
+        "total_price": 299.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250711047",
+    "transaction_date": "2025-07-11T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Cash",
+    "subtotal": 37291.0,
+    "tax_rate": 18.0,
+    "tax_amount": 6712.38,
+    "discount_rate": 20,
+    "discount_amount": 8800.676,
+    "total_amount": 35202.704,
+    "amount_paid": 35290.49599733629,
+    "change_amount": 34.53219759201602,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Nike Air Max 270",
+        "quantity": 1,
+        "unit_price": 12995.0,
+        "total_price": 12995.0
+      },
+      {
+        "product_name": "Coffee Maker",
+        "quantity": 3,
+        "unit_price": 7999.0,
+        "total_price": 23997.0
+      },
+      {
+        "product_name": "The Alchemist",
+        "quantity": 1,
+        "unit_price": 299.0,
+        "total_price": 299.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Loyalty points applied"
+  },
+  {
+    "transaction_number": "TXN20250729048",
+    "transaction_date": "2025-07-29T15:03:32.777755",
+    "customer_name": "David Brown",
+    "payment_method": "Cash",
+    "subtotal": 129038.0,
+    "tax_rate": 18.0,
+    "tax_amount": 23226.84,
+    "discount_rate": 20,
+    "discount_amount": 30452.968,
+    "total_amount": 121811.872,
+    "amount_paid": 121826.92470182967,
+    "change_amount": 89.01341570018849,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Coca Cola 500ml",
+        "quantity": 1,
+        "unit_price": 40.0,
+        "total_price": 40.0
+      },
+      {
+        "product_name": "Dell Laptop XPS 13",
+        "quantity": 1,
+        "unit_price": 125000.0,
+        "total_price": 125000.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 2,
+        "unit_price": 1999.0,
+        "total_price": 3998.0
+      }
+    ],
+    "cashier": "Staff User",
+    "notes": "Bulk purchase discount"
+  },
+  {
+    "transaction_number": "TXN20250708049",
+    "transaction_date": "2025-07-08T15:03:32.777755",
+    "customer_name": "Sarah Wilson",
+    "payment_method": "Cash",
+    "subtotal": 8997.0,
+    "tax_rate": 18.0,
+    "tax_amount": 1619.46,
+    "discount_rate": 20,
+    "discount_amount": 2123.292,
+    "total_amount": 8493.168,
+    "amount_paid": 8587.333397685303,
+    "change_amount": 86.9391062870618,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Harry Potter Collection",
+        "quantity": 3,
+        "unit_price": 2999.0,
+        "total_price": 8997.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": "Customer requested receipt"
+  },
+  {
+    "transaction_number": "TXN20250727050",
+    "transaction_date": "2025-07-27T15:03:32.777755",
+    "customer_name": "John Doe",
+    "payment_method": "Card",
+    "subtotal": 30033.0,
+    "tax_rate": 18.0,
+    "tax_amount": 5405.94,
+    "discount_rate": 0,
+    "discount_amount": 0.0,
+    "total_amount": 35438.94,
+    "amount_paid": 35478.00871031757,
+    "change_amount": 24.87264020519069,
+    "status": "completed",
+    "items": [
+      {
+        "product_name": "Levi's 501 Jeans",
+        "quantity": 3,
+        "unit_price": 4999.0,
+        "total_price": 14997.0
+      },
+      {
+        "product_name": "Wilson Tennis Racket",
+        "quantity": 1,
+        "unit_price": 8999.0,
+        "total_price": 8999.0
+      },
+      {
+        "product_name": "Football Size 5",
+        "quantity": 3,
+        "unit_price": 1999.0,
+        "total_price": 5997.0
+      },
+      {
+        "product_name": "Lay's Classic Chips",
+        "quantity": 2,
+        "unit_price": 20.0,
+        "total_price": 40.0
+      }
+    ],
+    "cashier": "Admin User",
+    "notes": ""
+  }
+]

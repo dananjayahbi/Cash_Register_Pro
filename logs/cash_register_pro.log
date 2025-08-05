@@ -1,0 +1,59 @@
+2025-08-05 14:11:05 - utils.logger - INFO - Logging initialized for Cash Register Pro v1.0.0
+2025-08-05 14:11:05 - utils.logger - INFO - Log file: E:\My_GitHub_Repos\Cash_Register_Pro\logs\cash_register_pro.log
+2025-08-05 14:11:05 - __main__ - INFO - Starting Cash Register Pro application...
+2025-08-05 14:11:05 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:11:06 - database.database_manager - INFO - Database tables created successfully
+2025-08-05 14:11:06 - database.database_manager - INFO - Default admin user created
+2025-08-05 14:11:06 - database.database_manager - INFO - Default staff user created
+2025-08-05 14:11:06 - database.database_manager - INFO - Default categories created
+2025-08-05 14:11:06 - database.database_manager - INFO - Default units created
+2025-08-05 14:11:06 - database.database_manager - INFO - Default payment methods created
+2025-08-05 14:11:06 - database.database_manager - INFO - Default currency created
+2025-08-05 14:11:06 - database.database_manager - INFO - Default tax rate created
+2025-08-05 14:11:06 - database.database_manager - INFO - Default customer created
+2025-08-05 14:11:07 - database.database_manager - INFO - Default data created successfully
+2025-08-05 14:11:07 - database.database_manager - INFO - Database initialized successfully
+2025-08-05 14:11:07 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:11:17 - ui.windows.login_window - INFO - User 'admin' logged in successfully
+2025-08-05 14:11:17 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:11:17 - ui.windows.main_window - INFO - Main window opened for user: admin (admin)
+2025-08-05 14:13:01 - ui.windows.main_window - INFO - Application closing
+2025-08-05 14:13:01 - __main__ - INFO - Application closed successfully
+2025-08-05 14:34:05 - utils.logger - INFO - Logging initialized for Cash Register Pro v1.0.0
+2025-08-05 14:34:05 - utils.logger - INFO - Log file: E:\My_GitHub_Repos\Cash_Register_Pro\logs\cash_register_pro.log
+2025-08-05 14:34:05 - __main__ - INFO - Starting Cash Register Pro application...
+2025-08-05 14:34:05 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:34:06 - database.database_manager - INFO - Database tables created successfully
+2025-08-05 14:34:06 - database.database_manager - INFO - Default categories created
+2025-08-05 14:34:06 - database.database_manager - INFO - Default units created
+2025-08-05 14:34:06 - database.database_manager - INFO - Default payment methods created
+2025-08-05 14:34:06 - database.database_manager - INFO - Default data created successfully
+2025-08-05 14:34:06 - database.database_manager - INFO - Database initialized successfully
+2025-08-05 14:34:06 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:34:09 - ui.windows.login_window - INFO - User 'admin' logged in successfully
+2025-08-05 14:34:09 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:34:10 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:34:10 - ui.windows.main_window - INFO - Main window opened for user: admin (admin)
+2025-08-05 14:34:39 - ui.components.reports_widget - INFO - Exporting report to PDF
+2025-08-05 14:34:54 - ui.components.reports_widget - INFO - Exporting report to CSV
+2025-08-05 14:34:57 - ui.components.reports_widget - INFO - Printing report
+2025-08-05 14:35:25 - ui.windows.main_window - INFO - User admin logged out
+2025-08-05 14:35:30 - ui.windows.main_window - INFO - User admin logged out
+2025-08-05 14:35:30 - ui.windows.main_window - INFO - Application closing
+2025-08-05 14:35:32 - ui.windows.login_window - INFO - User 'staff' logged in successfully
+2025-08-05 14:35:32 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:35:32 - ui.windows.main_window - INFO - Main window opened for user: staff (staff)
+2025-08-05 14:35:50 - ui.components.options_widget - INFO - Theme changed to: blue
+2025-08-05 14:35:50 - ui.windows.main_window - INFO - Theme changed to: blue
+2025-08-05 14:35:51 - ui.components.options_widget - INFO - Theme changed to: dark
+2025-08-05 14:35:51 - ui.windows.main_window - INFO - Theme changed to: dark
+2025-08-05 14:36:17 - ui.components.options_widget - INFO - Theme changed to: blue
+2025-08-05 14:36:17 - ui.windows.main_window - INFO - Theme changed to: blue
+2025-08-05 14:37:05 - ui.windows.main_window - INFO - User staff logged out
+2025-08-05 14:37:05 - ui.windows.main_window - INFO - Application closing
+2025-08-05 14:37:54 - ui.windows.login_window - INFO - User 'admin' logged in successfully
+2025-08-05 14:37:54 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:37:54 - database.database_manager - INFO - Database engine created: sqlite:///E:\My_GitHub_Repos\Cash_Register_Pro\data\cash_register_pro.db
+2025-08-05 14:37:54 - ui.windows.main_window - INFO - Main window opened for user: admin (admin)
+2025-08-05 14:53:02 - ui.windows.main_window - INFO - Application closing
+2025-08-05 14:53:03 - __main__ - INFO - Application closed successfully

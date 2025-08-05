@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Electronics",
+    "description": "Products in the Electronics category",
+    "is_active": true,
+    "sort_order": 1,
+    "created_at": "2025-08-05T15:03:32.788441"
+  },
+  {
+    "name": "Clothing",
+    "description": "Products in the Clothing category",
+    "is_active": true,
+    "sort_order": 2,
+    "created_at": "2025-08-05T15:03:32.788455"
+  },
+  {
+    "name": "Food & Beverages",
+    "description": "Products in the Food & Beverages category",
+    "is_active": true,
+    "sort_order": 3,
+    "created_at": "2025-08-05T15:03:32.788460"
+  },
+  {
+    "name": "Books",
+    "description": "Products in the Books category",
+    "is_active": true,
+    "sort_order": 4,
+    "created_at": "2025-08-05T15:03:32.788463"
+  },
+  {
+    "name": "Sports",
+    "description": "Products in the Sports category",
+    "is_active": true,
+    "sort_order": 5,
+    "created_at": "2025-08-05T15:03:32.788466"
+  },
+  {
+    "name": "Home & Garden",
+    "description": "Products in the Home & Garden category",
+    "is_active": true,
+    "sort_order": 6,
+    "created_at": "2025-08-05T15:03:32.788470"
+  },
+  {
+    "name": "Health & Beauty",
+    "description": "Products in the Health & Beauty category",
+    "is_active": true,
+    "sort_order": 7,
+    "created_at": "2025-08-05T15:03:32.788473"
+  },
+  {
+    "name": "Toys & Games",
+    "description": "Products in the Toys & Games category",
+    "is_active": true,
+    "sort_order": 8,
+    "created_at": "2025-08-05T15:03:32.788476"
+  },
+  {
+    "name": "Automotive",
+    "description": "Products in the Automotive category",
+    "is_active": true,
+    "sort_order": 9,
+    "created_at": "2025-08-05T15:03:32.788479"
+  },
+  {
+    "name": "Other",
+    "description": "Products in the Other category",
+    "is_active": true,
+    "sort_order": 10,
+    "created_at": "2025-08-05T15:03:32.788482"
+  }
+]
